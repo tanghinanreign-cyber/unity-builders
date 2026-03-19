@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<header>
+  <h1>UNITY BUILDERS</h1>
+  <p>"Together We Create, Together We Achieve"</p>
+</header>
+
+<section>
+  <h2>Our Team Video</h2>
+  <video controls autoplay muted loop>
+    <source src="your-video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</section>
+
+<section>
+  <h2>About Our Team</h2>
+  <p>We are a group of dedicated students working together to build creative and meaningful projects. Our teamwork, cooperation, and passion drive us to succeed.</p>
+</section>
+
+<section>
+  <h2>Team Leader</h2>
+  <div class="team">
+    <div class="member">
+      <h3>Keith</h3>
+      <p>Team Leader</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Members</h2>
+  <div class="team">
+    <div class="member">Mark</div>
+    <div class="member">Joshua</div>
+    <div class="member">Clarck</div>
+    <div class="member">Reniel</div>
+    <div class="member">Chris</div>
+    <div class="member">France</div>
+    <div class="member">TJ</div>
+    <div class="member">Rex</div>
+    <div class="member">Alexander</div>
+    <div class="member">Miguel</div>
+    <div class="member">Nendel</div>
+    <div class="member">Reign</div>
+    <div class="member">Eliazar</div>
+    <div class="member">Jayric</div>
+    <div class="member">Rogie</div>
+    <div class="member">Jomari</div>
+    <div class="member">Alrin</div>
+    <div class="member">Edwin</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Unity Builders | All Rights Reserved</p>
+</footer>
